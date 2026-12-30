@@ -55,7 +55,7 @@
 
 *students college and course tracking app*
 
-**Preview:** [omimaro](https://sortedoff.limelab.site)
+**Preview:** [sortedoff](https://sortedoff.limelab.site)
 
 
 ---
